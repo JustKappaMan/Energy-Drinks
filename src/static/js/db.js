@@ -3263,4 +3263,11 @@ export const DB = [
     rating: 4,
     description: "Умеренно сладкий и очень молочный кофе.",
   },
+  {
+    id: 465,
+    brand: "Monster Energy",
+    flavor: "Juice Voodoo Grape",
+    rating: 4,
+    description: "Вкус соков из красного и белого винограда.",
+  },
 ];
