@@ -3274,7 +3274,7 @@ export const DB = [
     id: 466,
     brand: "Monster Energy",
     flavor: "Killer Brew Mean Bean",
-    rating: 4,
+    rating: 3,
     description: "Тот же «Monster Energy Java Mean Bean», но с большим содержанием кофеина.",
   },
 ];
