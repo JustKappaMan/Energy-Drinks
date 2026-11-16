@@ -3270,4 +3270,11 @@ export const DB = [
     rating: 4,
     description: "Вкус соков из красного и белого винограда.",
   },
+  {
+    id: 466,
+    brand: "Monster Energy",
+    flavor: "Killer Brew Mean Bean",
+    rating: 4,
+    description: "Тот же «Monster Energy Java Mean Bean», но с большим содержанием кофеина.",
+  },
 ];
