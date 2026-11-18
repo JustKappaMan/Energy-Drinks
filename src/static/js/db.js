@@ -3277,4 +3277,12 @@ export const DB = [
     rating: 3,
     description: "Тот же «Monster Energy Java Mean Bean», но с большим содержанием кофеина.",
   },
+  {
+    id: 467,
+    brand: "Flash Up",
+    flavor: "Lemon Waffle",
+    rating: 2,
+    description:
+      "Действительно вкус вафли. Но она, в отличии от другой выпечки, как-то неприятно ощущается в жидком виде.",
+  },
 ];
