@@ -3320,4 +3320,11 @@ export const DB = [
     rating: 4,
     description: "Умеренно сладкий и сливочный кофе с карамельными нотками.",
   },
+  {
+    id: 473,
+    brand: "Monster Energy",
+    flavor: "Orange Dreamsicle",
+    rating: 3,
+    description: "Вкус сливочно-ванильного апельсина.",
+  },
 ];
