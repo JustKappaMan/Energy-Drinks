@@ -3292,4 +3292,11 @@ export const DB = [
     rating: 3,
     description: "Яркий вкус тархуна с леденцовым послевкусием зелёного яблока.",
   },
+  {
+    id: 469,
+    brand: "Gorilla",
+    flavor: "Mojito",
+    rating: 3,
+    description: "Натуральный вкус лайма с послевкусием мяты.",
+  },
 ];
