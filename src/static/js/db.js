@@ -3327,4 +3327,11 @@ export const DB = [
     rating: 3,
     description: "Вкус сливочно-ванильного апельсина.",
   },
+  {
+    id: 474,
+    brand: "Monster Energy",
+    flavor: "Electric Blue",
+    rating: 3,
+    description: "Вкус сладкой голубой малины.",
+  },
 ];
