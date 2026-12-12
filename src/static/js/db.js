@@ -3313,4 +3313,11 @@ export const DB = [
     rating: 3,
     description: "Приятный вкус клубники в компании с лаймом и мятой.",
   },
+  {
+    id: 472,
+    brand: "Monster Energy",
+    flavor: "Java Salted Caramel",
+    rating: 4,
+    description: "Умеренно сладкий и сливочный кофе с карамельными нотками.",
+  },
 ];
