@@ -3299,4 +3299,11 @@ export const DB = [
     rating: 3,
     description: "Натуральный вкус лайма с послевкусием мяты.",
   },
+  {
+    id: 470,
+    brand: "Monster Energy",
+    flavor: "Ultra Blue Hawaiian",
+    rating: 3,
+    description: "Приглушенный вкус ананаса. Нотки кокоса и прочих тропических плодов.",
+  },
 ];
