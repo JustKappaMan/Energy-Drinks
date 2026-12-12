@@ -192,7 +192,7 @@ export const DB = [
     id: 28,
     brand: "Monster Energy",
     flavor: "Juiced Mango Loco",
-    rating: 5,
+    rating: 4,
     description: "Много сока манго. Сладость сменяется кислинкой. Приятные вкус и консистенция.",
   },
   {
@@ -249,8 +249,8 @@ export const DB = [
     id: 36,
     brand: "Monster Energy",
     flavor: "Ultra White Zero",
-    rating: 2,
-    description: "Обволакивающий вкус подсластителей с нотками цитруса. Не понимаю всеобщего обожания.",
+    rating: 3,
+    description: "Обволакивающий вкус подсластителей с нотками цитруса.",
   },
   {
     id: 37,
@@ -552,7 +552,7 @@ export const DB = [
     id: 79,
     brand: "Volt Energy",
     flavor: "No Sugar",
-    rating: 2,
+    rating: 1,
     description: "Тот же «Volt Energy Original», но без сахара. Словно дешёвый лимонад.",
   },
   {
@@ -694,7 +694,7 @@ export const DB = [
     id: 99,
     brand: "Burn",
     flavor: "Watermelon",
-    rating: 4,
+    rating: 3,
     description:
       "Вкус похож на арбуз (если сравнивать с «Monster Energy Ultra Watermelon» например). Подсластители не мерзкие.",
   },
@@ -737,7 +737,7 @@ export const DB = [
     id: 105,
     brand: "Monster Energy",
     flavor: "M3 Extra Strength",
-    rating: 4,
+    rating: 3,
     description:
       "Более насыщенная версия «Monster Energy Original» в крохотном объёме с тем же содержанием активных веществ.",
   },
@@ -794,7 +794,7 @@ export const DB = [
     id: 113,
     brand: "Monster Energy",
     flavor: "Original",
-    rating: 4,
+    rating: 3,
     description: "Вкус женьшеня. Кислинка сменяется обволакивающей сладостью. Пьётся как сироп.",
   },
   {
@@ -878,7 +878,7 @@ export const DB = [
     id: 125,
     brand: "Powercell",
     flavor: "Mojito",
-    rating: 4,
+    rating: 3,
     description: "Приятный вкус мохито. В составе натуральные масла мяты и лайма.",
   },
   {
@@ -887,7 +887,7 @@ export const DB = [
     flavor: "Zero Sugar",
     rating: 2,
     description:
-      "Очень похож на «Adrenaline Rush Zero Sugar Silver Energy». Такой же посредственный мультифруктовый вкус и такие же мерзкие подсластители на послевкусии.",
+      "Очень похож на «Adrenaline Rush Zero Sugar Silver Energy». Такой же посредственный мультифруктовый вкус и такие же неприятные подсластители на послевкусии.",
   },
   {
     id: 127,
@@ -1071,7 +1071,7 @@ export const DB = [
     brand: "Rockstar",
     flavor: "Original Zero Sugar",
     rating: 1,
-    description: "Классический вкус. Очень сильно чувствуются подсластители.",
+    description: "Неприятный классический вкус. Очень сильно чувствуются подсластители.",
   },
   {
     id: 153,
@@ -1141,7 +1141,7 @@ export const DB = [
     brand: "Adrenaline Rush",
     flavor: "Zero Sugar",
     rating: 1,
-    description: "Вкус подсластителей. Закос под «Monster Energy Ultra White Zero».",
+    description: "Неприятный вкус подсластителей. Закос под «Monster Energy Ultra White Zero».",
   },
   {
     id: 163,
@@ -1183,8 +1183,7 @@ export const DB = [
     brand: "Bombbar",
     flavor: "Strawberries",
     rating: 2,
-    description:
-      "Посредственный вкус клубники, стоит немного выветриться и становится совсем неприятным. Нотки гуараны",
+    description: "Посредственный вкус клубники. Нотки гуараны",
   },
   {
     id: 169,
@@ -1324,7 +1323,7 @@ export const DB = [
     brand: "Adrenaline Rush",
     flavor: "VitPower Личи",
     rating: 2,
-    description: "Неплохие вкус и аромат личи. Сильно чувствуются подсластители.",
+    description: "Вкус и аромат личи. Сильно чувствуются подсластители.",
   },
   {
     id: 189,
@@ -1591,14 +1590,14 @@ export const DB = [
     brand: "PULSEUP",
     flavor: "Berry Energy",
     rating: 3,
-    description: "Сладкий ягодно-леденцовый вкус. Не хватает кислинки и свежести.",
+    description: "Приятный ягодно-леденцовый вкус.",
   },
   {
     id: 227,
     brand: "The Scandalist",
     flavor: "Geneve 1988",
     rating: 2,
-    description: "Вкус черничной глазури и сахарной посыпки для пончика.",
+    description: "Вкус черничной глазури и сахарной посыпки пончика.",
   },
   {
     id: 228,
@@ -1780,21 +1779,21 @@ export const DB = [
     brand: "Go Champ",
     flavor: "Арбуз-Грейпфрут",
     rating: 2,
-    description: "Неприятные вкус арбуза и горечь грейпфрута. Маленький объём, цена завыщена.",
+    description: "Неприятные вкус арбуза и горечь грейпфрута.",
   },
   {
     id: 254,
     brand: "Go Champ",
     flavor: "Original",
     rating: 2,
-    description: "Типичный классический вкус. Маленький объём, цена завыщена.",
+    description: "Посредственный классический вкус.",
   },
   {
     id: 255,
     brand: "Go Champ",
     flavor: "Манго-Баобаб",
     rating: 2,
-    description: "Обычный вкус манго. Нотки чего-то вроде имбиря. Маленький объём, цена завыщена.",
+    description: "Обычный вкус манго. Нотки чего-то вроде имбиря.",
   },
   {
     id: 256,
@@ -1850,14 +1849,14 @@ export const DB = [
     brand: "by БАСТА",
     flavor: "Энергетик",
     rating: 2,
-    description: "Неплохой классический вкус. Маленький объём.",
+    description: "Обычный классический вкус. Маленький объём.",
   },
   {
     id: 264,
     brand: "Lit Energy",
     flavor: "Granat",
     rating: 3,
-    description: "Максимально приближенный к гранатовому соку вкус.",
+    description: "Приближенный к гранатовому соку вкус.",
   },
   {
     id: 265,
@@ -1941,7 +1940,7 @@ export const DB = [
     brand: "HQD Energy",
     flavor: "Sparky Boom",
     rating: 2,
-    description: "Неприятные искусственные вкус и аромат малины.",
+    description: "Искусственные вкус и аромат малины.",
   },
   {
     id: 277,
@@ -2025,7 +2024,7 @@ export const DB = [
     brand: "Monster Energy",
     flavor: "Juiced Bad Apple",
     rating: 4,
-    description: "Вкус кислого яблочного сока. Груша, киви и вишня на послевкусии.",
+    description: "Вкус кислого яблочного сока. Нотки груши, киви и вишни на послевкусии.",
   },
   {
     id: 289,
@@ -2053,9 +2052,9 @@ export const DB = [
     id: 292,
     brand: "Volt Energy",
     flavor: "Grape Guava",
-    rating: 4,
+    rating: 3,
     description:
-      "Яркий и приятный вкус красного винограда. Тропическая сладость гуавы. Подсластители практически не чувствуются.",
+      "Неплохой вкус красного винограда. Тропическая сладость гуавы. Подсластители практически не чувствуются.",
   },
   {
     id: 293,
@@ -2084,7 +2083,7 @@ export const DB = [
     brand: "Volt Energy",
     flavor: "Popcorn",
     rating: 1,
-    description: "Вкус подгоревшего карамельного попкорна с мерзкой кислинкой.",
+    description: "Вкус сгоревшего карамельного попкорна с мерзкой кислинкой. Это не должно существовать.",
   },
   {
     id: 297,
@@ -2188,8 +2187,8 @@ export const DB = [
     id: 311,
     brand: "Burn",
     flavor: "Цитрусовый Микс",
-    rating: 2,
-    description: "Один в один «Monster Energy Ultra White Zero».",
+    rating: 3,
+    description: "Практически один в один «Monster Energy Ultra White Zero».",
   },
   {
     id: 312,
@@ -2217,7 +2216,7 @@ export const DB = [
     brand: "Monster Energy",
     flavor: "Ultra Fantasy Ruby Red",
     rating: 3,
-    description: "Вкус «Monster Energy Ultra White Zero» со слегка доминирующим грейпфрутом.",
+    description: "Вкус «Monster Energy Ultra White Zero» с доминирующим грейпфрутом.",
   },
   {
     id: 316,
@@ -2399,14 +2398,14 @@ export const DB = [
     brand: "HQD Energy",
     flavor: "Strawberry Cream By Scally Milano",
     rating: 4,
-    description: "Приятный вкус клубники со сливками. Нотки клубничного сока. Хороший состав.",
+    description: "Приятный вкус клубники со сливками. Нотки клубничного сока. Отличный состав.",
   },
   {
     id: 342,
     brand: "HQD Energy",
     flavor: "Blago White Cherry",
     rating: 4,
-    description: "Приятный вкус вишнёвого сока. Нотки яблочного сока. Хороший состав.",
+    description: "Приятный вкус вишнёвого сока. Нотки яблочного сока. Отличный состав.",
   },
   {
     id: 343,
@@ -2441,7 +2440,7 @@ export const DB = [
     brand: "Байкал",
     flavor: "Тропический Микс",
     rating: 3,
-    description: "Просто нормальный тропический вкус. Доминирует манго. Полностью на сахаре.",
+    description: "Нормальный тропический вкус. Доминирует манго. Полностью на сахаре.",
   },
   {
     id: 348,
@@ -2483,14 +2482,14 @@ export const DB = [
     brand: "HQD Energy",
     flavor: "Belarus Apples By Voskresenskii",
     rating: 5,
-    description: "Вкус натурального нектара из спелых красных яблок. Один из самых вкусных напитков в целом.",
+    description: "Вкус натурального нектара из спелых красных яблок.",
   },
   {
     id: 354,
     brand: "HQD Energy",
     flavor: "Surgut Currant By Rousemebaby",
     rating: 4,
-    description: "Приятный вкус чёрной смородины. В составе 14 соков. Отличный ягодный энергетик.",
+    description: "Приятный вкус чёрной смородины. В составе 14 соков.",
   },
   {
     id: 355,
@@ -2510,8 +2509,8 @@ export const DB = [
     id: 357,
     brand: "PULSEUP",
     flavor: "Multivitamin",
-    rating: 3,
-    description: "Приятный вкус экстракта ацеролы.",
+    rating: 4,
+    description: "Очень приятный и насыщенный вкус экстракта ацеролы.",
   },
   {
     id: 358,
@@ -2595,7 +2594,7 @@ export const DB = [
     brand: "Monster Energy",
     flavor: "Lando Norris",
     rating: 3,
-    description: "Смесь вкусов дыни и кислых цитрусовых. Обволакивающие сахзамы.",
+    description: "Смесь вкусов дыни и кислых цитрусовых. Обволакивающий сахзам.",
   },
   {
     id: 370,
@@ -2651,7 +2650,7 @@ export const DB = [
     brand: "by БАСТА",
     flavor: "Гранат Барбарис",
     rating: 3,
-    description: "Не железистый, но и не водянистый вкус граната. Нотки барбариса.",
+    description: "Нормальный вкус граната. Нотки барбариса.",
   },
   {
     id: 378,
@@ -2727,15 +2726,15 @@ export const DB = [
     id: 388,
     brand: "HQD Energy",
     flavor: "Mandarin Ginger",
-    rating: 3,
-    description: "Обычный вкус мандарина. Острое послевкусие с яркими нотками имбиря.",
+    rating: 4,
+    description: "Вкус мандарина. Острое послевкусие с яркими нотками имбиря.",
   },
   {
     id: 389,
     brand: "Target",
     flavor: "Peach",
     rating: 3,
-    description: "Просто приятный вкус персика.",
+    description: "Приятный вкус персика.",
   },
   {
     id: 390,
@@ -2776,7 +2775,7 @@ export const DB = [
     id: 395,
     brand: "HQD Energy",
     flavor: "Purpp Grape By Smokepurpp",
-    rating: 4,
+    rating: 5,
     description: "Приятный и натуральный вкус красного винограда. Сок красного винограда в составе.",
   },
   {
@@ -2791,7 +2790,7 @@ export const DB = [
     brand: "Hell",
     flavor: "Classic",
     rating: 3,
-    description: "Приятный, но очень водянистый классический вкус.",
+    description: "Приятный, но водянистый классический вкус.",
   },
   {
     id: 398,
@@ -2840,7 +2839,7 @@ export const DB = [
     brand: "Cayman",
     flavor: "Original Energy",
     rating: 1,
-    description: "Неприятный мультифруктовый вкус. Аспартам в составе. Ещё и недешевый.",
+    description: "Мерзкий мультифруктовый вкус. Аспартам в составе. Ещё и недешевый.",
   },
   {
     id: 405,
@@ -2988,7 +2987,7 @@ export const DB = [
     brand: "Double Pull",
     flavor: "Americano",
     rating: 1,
-    description: "Вкус растворимого кофе с кислинкой на послевкусии.",
+    description: "Вкус дешевого растворимого кофе с кислинкой на послевкусии.",
   },
   {
     id: 426,
@@ -3093,7 +3092,7 @@ export const DB = [
     brand: "Burn",
     flavor: "Мармеладная Энергия",
     rating: 3,
-    description: "Вкус сладкого мармелада.",
+    description: "Вкус очень сладкого мармелада.",
   },
   {
     id: 441,
@@ -3212,7 +3211,7 @@ export const DB = [
     brand: "No Limit",
     flavor: "Original",
     rating: 2,
-    description: "Блеклая реализация классического вкуса энергетика с кислинкой.",
+    description: "Блеклая реализация классического вкуса энергетика.",
   },
   {
     id: 458,
@@ -3247,14 +3246,14 @@ export const DB = [
     brand: "Monster Energy",
     flavor: "Ultra Red White & Blue Razz",
     rating: 2,
-    description: "Слегка водянистый вкус голубой малины.",
+    description: "Водянистый вкус голубой малины.",
   },
   {
     id: 463,
     brand: "Monster Energy",
     flavor: "Java Mean Bean",
     rating: 3,
-    description: "Очень сладкий и сливочный кофе с ноткой ванили.",
+    description: "Очень сладкий и сливочный кофе с ванильной ноткой.",
   },
   {
     id: 464,
@@ -3268,7 +3267,7 @@ export const DB = [
     brand: "Monster Energy",
     flavor: "Juice Voodoo Grape",
     rating: 4,
-    description: "Вкус соков из красного и белого винограда.",
+    description: "Вкус смеси из соков красного и белого винограда.",
   },
   {
     id: 466,
@@ -3304,7 +3303,7 @@ export const DB = [
     brand: "Monster Energy",
     flavor: "Ultra Blue Hawaiian",
     rating: 3,
-    description: "Приглушенный вкус ананаса. Нотки кокоса и прочих тропических плодов.",
+    description: "Приглушённый вкус ананаса. Нотки кокоса и прочих тропических плодов.",
   },
   {
     id: 471,
