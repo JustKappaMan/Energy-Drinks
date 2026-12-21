@@ -3340,4 +3340,11 @@ export const DB = [
     rating: 2,
     description: "Проходной оригинальный вкус без яркой кислинки.",
   },
+  {
+    id: 476,
+    brand: "Doma By Guf",
+    flavor: "№02 Энергия",
+    rating: 2,
+    description: "Проходной вкус красных ягод.",
+  },
 ];
