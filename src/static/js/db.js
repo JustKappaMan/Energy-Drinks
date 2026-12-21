@@ -3333,4 +3333,11 @@ export const DB = [
     rating: 3,
     description: "Вкус сладкой голубой малины.",
   },
+  {
+    id: 475,
+    brand: "Doma By Guf",
+    flavor: "№01 Ориджинал",
+    rating: 2,
+    description: "Проходной оригинальный вкус без яркой кислинки.",
+  },
 ];
