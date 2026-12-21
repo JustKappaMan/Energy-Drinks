@@ -3347,4 +3347,11 @@ export const DB = [
     rating: 2,
     description: "Проходной вкус красных ягод.",
   },
+  {
+    id: 477,
+    brand: "Doma By Guf",
+    flavor: "№03 Тропик",
+    rating: 2,
+    description: "Проходной тропический микс.",
+  },
 ];
