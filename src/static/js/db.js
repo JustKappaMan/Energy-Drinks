@@ -3368,4 +3368,11 @@ export const DB = [
     rating: 4,
     description: "Умеренно сладкий и сливочный кофе с шоколадным привкусом.",
   },
+  {
+    id: 480,
+    brand: "Monster Energy",
+    flavor: "Killer Brew Loca Moca",
+    rating: 4,
+    description: "Тот же «Monster Energy Java Loca Moca», но с большим содержанием кофеина.",
+  },
 ];
