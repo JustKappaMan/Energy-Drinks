@@ -3361,4 +3361,11 @@ export const DB = [
     rating: 2,
     description: "Посредственный вкус кислого персика.",
   },
+  {
+    id: 479,
+    brand: "Monster Energy",
+    flavor: "Java Loca Moca",
+    rating: 4,
+    description: "Умеренно сладкий и сливочный кофе с шоколадным привкусом.",
+  },
 ];
