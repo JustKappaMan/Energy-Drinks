@@ -3354,4 +3354,11 @@ export const DB = [
     rating: 2,
     description: "Проходной тропический микс.",
   },
+  {
+    id: 478,
+    brand: "Doma By Guf",
+    flavor: "№04 Персик",
+    rating: 2,
+    description: "Посредственный вкус кислого персика.",
+  },
 ];
